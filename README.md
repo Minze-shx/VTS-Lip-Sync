@@ -1,7 +1,5 @@
 # **VTS Lip Sync**
 
-------
-
 VTube Studio 对口型工具。
 
 - 用于VTube Studio的插件。方便后期录制翻唱、小剧场、音声视频时的对口型工具。将「干声 + 无时间轴歌词 / 台词」变成可识别的口型轨道，播放时实时注入 VTube Studio。
