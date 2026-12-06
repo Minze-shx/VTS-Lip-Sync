@@ -1,0 +1,166 @@
+VTS Lip Sync - THIRD-PARTY NOTICES
+==========================================================================
+
+This file lists the third-party software and data that are bundled with, or
+redistributed inside, VTS Lip Sync. Each component remains under its own
+license and copyright; the project's own license (LICENSE.txt) does not apply
+to them, and these licenses do not restrict the project's own terms.
+
+Full license texts for the main components are shipped in the LICENSES folder
+next to this file. For Python packages the exact license text and copyright
+notice are also present inside the shipped environment at
+    runtime\site\<package>-<version>.dist-info\
+so the complete attribution travels with the binary distribution even when a
+package is not listed in LICENSES\.
+
+
+--------------------------------------------------------------------------
+1. APPLICATION RUNTIME AND JAVASCRIPT LIBRARIES
+--------------------------------------------------------------------------
+
+Electron 33.4.11                                   MIT
+    The desktop runtime. Ships as VTS Lip Sync.exe plus *.dll / *.pak /
+    locales\ and the Chromium third-party notices.
+    Copyright (c) Electron contributors; Copyright (c) 2013-2020 GitHub Inc.
+    Text: LICENSES\Electron-MIT.txt
+
+Chromium and its bundled third-party libraries           BSD-3-Clause + others
+    Included inside the Electron runtime. The complete machine-readable list
+    of Chromium's third-party components and their licenses ships as
+    LICENSES\Chromium-LICENSES.html (also present at the package root as
+    LICENSES.chromium.html, as Electron ships it).
+
+ws 8.x                                             MIT
+    WebSocket client used to talk to the VTube Studio API.
+    Copyright (c) 2011 Einar Otto Stangvik; 2013 Arnout Kazemier and
+    contributors; 2016 Luigi Pinca and contributors.
+    Text: LICENSES\ws-MIT.txt
+
+bytenode 2.1.0                                     MIT
+    Used at build time to turn the main-process script into V8 bytecode, and
+    at run time to load it. Copyright (c) 2018 Osama Abbas.
+    Text: LICENSES\bytenode-MIT.txt
+
+
+--------------------------------------------------------------------------
+2. SPEECH RECOGNITION MODELS
+--------------------------------------------------------------------------
+
+w2v2-ja / w2v2-zh / w2v2-en (model weights)      Apache-2.0
+    Fine-tuned wav2vec2 XLSR-53 checkpoints (base model
+    facebook/wav2vec2-large-xlsr-53) used for CTC forced alignment of
+    Japanese, Chinese and English lyrics. The Chinese checkpoint's model card
+    declares Apache-2.0; the XLSR-53 base model is Apache-2.0 as published on
+    the Hugging Face Hub.
+    Text: LICENSES\Apache-2.0.txt
+    These weights are data, not code: they are not covered by LICENSE.txt.
+
+
+--------------------------------------------------------------------------
+3. ANALYSIS ENVIRONMENT (Python)
+--------------------------------------------------------------------------
+
+CPython 3.12.14                                        PSF-2.0
+    Bundled interpreter at runtime\python\.
+    Text: LICENSES\Python-PSF-2.0.txt
+
+PyTorch 2.9.1+cu126 (CUDA build) / 2.15.0+cpu (CPU build)   BSD-3-Clause
+    The CUDA build redistributes NVIDIA CUDA runtime and cuDNN libraries
+    inside torch\lib\; those are covered by NVIDIA's CUDA Toolkit EULA and
+    the notices included in LICENSES\torch-BSD-3-Clause.txt.
+    Text: LICENSES\torch-BSD-3-Clause.txt
+
+Transformers 5.22.1                                Apache-2.0
+    Text: LICENSES\Apache-2.0.txt
+
+NumPy 2.5.4                        BSD-3-Clause (plus 0BSD / MIT / Zlib / CC0-1.0)
+    Text: LICENSES\numpy-BSD-3-Clause.txt
+
+SciPy 1.18.1                                       BSD-3-Clause
+    Text inside runtime\site\scipy-1.18.1.dist-info\
+
+SudachiPy 0.7.0 / sudachidict_core 20261015        Apache-2.0
+    Japanese tokenizer and dictionary.
+    Text: LICENSES\Apache-2.0.txt
+
+CMU Pronouncing Dictionary data                    BSD-2-Clause
+    core\cmudict.dict, read by the English front-end. Copyright (C)
+    1993-2015 Carnegie Mellon University.
+    Text: LICENSES\CMUdict-BSD-2-Clause.txt
+
+PyArmor runtime (pyarmor_runtime_000000)           PyArmor EULA
+    Generated runtime that executes the obfuscated analysis modules. It is
+    produced by PyArmor 9 and distributed under the PyArmor End User License
+    Agreement; it may be redistributed together with the obfuscated scripts.
+    Text: LICENSES\PyArmor-EULA.txt
+
+
+--------------------------------------------------------------------------
+4. PYTHON PACKAGES IN runtime\site\
+--------------------------------------------------------------------------
+
+The following packages are installed in the bundled site-packages directory.
+Each one is redistributed unmodified, together with its own license file in
+its .dist-info directory.
+
+  annotated-doc                0.0.5        MIT                                dist-info
+  anyio                        4.16.0       MIT                                dist-info
+  cffi                         2.1.1        MIT-0                              dist-info
+  click                        8.5.0        BSD-3-Clause                       dist-info
+  colorama                     0.4.6        BSD License                        dist-info
+  filelock                     4.2.7        MIT                                dist-info
+  fsspec                       2026.9.0     BSD-3-Clause                       dist-info
+  h11                          0.16.0       MIT                                dist-info
+  hf-xet                       1.8.0        Apache-2.0                         dist-info
+  httpcore2                    2.16.0       BSD-3-Clause                       dist-info
+  httpx2                       2.16.0       BSD-3-Clause                       dist-info
+  huggingface_hub              2.4.0        Apache-2.0                         dist-info
+  idna                         3.20         BSD-3-Clause                       dist-info
+  importlib_metadata           10.1.0       Apache-2.0                         dist-info
+  importlib_resources          7.1.0        Apache-2.0                         dist-info
+  Jinja2                       3.1.6        BSD License                        dist-info
+  markdown-it-py               4.2.0        MIT License                        dist-info
+  MarkupSafe                   3.0.4        BSD-3-Clause                       dist-info
+  mdurl                        0.1.2        MIT License                        dist-info
+  mpmath                       1.3.0        BSD                                dist-info
+  networkx                     3.7          BSD-3-Clause                       dist-info
+  numpy                        2.5.4        BSD-3-Clause AND 0BSD AND MIT AND  dist-info
+  packaging                    26.3         Apache-2.0 OR BSD-2-Clause         dist-info
+  pycparser                    3.12         BSD-3-Clause                       dist-info
+  Pygments                     2.21.0       BSD-2-Clause                       dist-info
+  pypinyin                     0.55.0       MIT                                dist-info
+  PyYAML                       6.0.3        MIT                                dist-info
+  regex                        2026.9.29    Apache-2.0 AND CNRI-Python         dist-info
+  rich                         15.0.0       MIT                                dist-info
+  safetensors                  0.8.0        Apache Software License            dist-info
+  scipy                        1.18.1       Copyright (c) 2001-2002 Enthought, dist-info
+  shellingham                  1.5.4        ISC License                        dist-info
+  soundfile                    0.14.0       BSD 3-Clause License               dist-info
+  sudachidict-core             20261015     Apache-2.0                         dist-info
+  SudachiPy                    0.7.0        Apache-2.0                         dist-info
+  sympy                        1.14.0       BSD                                dist-info
+  tokenizers                   0.23.3       Apache Software License            see package metadata
+  torch                        2.9.1+cu126  BSD-3-Clause                       dist-info
+  tqdm                         4.70.1       MPL-2.0 AND MIT                    dist-info
+  transformers                 5.22.1       Apache 2.0 License                 dist-info
+  truststore                   0.10.5       MIT                                dist-info
+  typer                        0.27.3       MIT                                dist-info
+  typing_extensions            4.16.0       PSF-2.0                            dist-info
+  zipp                         4.1.2        MIT                                dist-info
+
+--------------------------------------------------------------------------
+5. NOTES
+--------------------------------------------------------------------------
+
+* Every third-party component listed above is redistributed unmodified,
+  exactly as published by its author, so its own license continues to apply.
+* The CMU Pronouncing Dictionary data (core\cmudict.dict) is shipped as plain
+  data under the BSD-2-Clause license and is read by the Software's own
+  parser; the GPL-3.0 `cmudict` Python package is not included in this
+  distribution.
+* Nothing in the Software's own license (LICENSE.txt) grants any right in a
+  third-party component beyond that component's own license, and no
+  third-party component may be relicensed under the Software's license.
+* This file, LICENSE.txt and the LICENSES folder must accompany every copy of
+  the Software distributed by the Licensor or distributed with the Licensor's
+  permission.
