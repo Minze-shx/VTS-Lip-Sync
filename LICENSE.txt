@@ -290,7 +290,6 @@ reverse-engineer it; remove its notices; use its name to imply endorsement.
 The Software comes with no warranty and no support obligation.
 
 --------------------------------------------------------------------------
-
 中文摘要（不具约束力，仅为方便理解）
 --------------------------------------------------------------------------
 
